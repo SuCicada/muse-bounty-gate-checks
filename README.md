@@ -1,4 +1,4 @@
-# bounty-gate-checks
+# muse-bounty-gate-checks
 
 A [Muse](https://muse.ai) skill that teaches your agent to verify a
 bounty, contest, or money-making lead **before** recommending it — or
@@ -28,10 +28,16 @@ after hours of work that your country was never on the eligibility list.
 
 ## Install
 
-Clone this repository into your Muse custom-skills directory:
+One line, via the [skills CLI](https://skills.sh):
 
 ```sh
-git clone https://github.com/SuCicada/bounty-gate-checks \
+npx skills add SuCicada/muse-bounty-gate-checks
+```
+
+Or clone this repository into your Muse custom-skills directory:
+
+```sh
+git clone https://github.com/SuCicada/muse-bounty-gate-checks \
   ~/workspace/custom-skills/bounty_gate_checks
 ```
 
@@ -54,8 +60,9 @@ from. The skill is a single `SKILL.md`; there is nothing to build.
 现场核）、打款方式与截止时间——最后给一张带来源的门核查表和结论
 （可做 / 观望 / 跳过），而不是直接开干或直接判死刑。
 
-安装：把本仓库 clone 到你的 Muse custom-skills 目录即可，单个
-`SKILL.md`，无需构建。
+安装：一行命令 `npx skills add SuCicada/muse-bounty-gate-checks`，
+或把本仓库 clone 到你的 Muse custom-skills 目录。单个 `SKILL.md`，
+无需构建。
 
 ## License
 
