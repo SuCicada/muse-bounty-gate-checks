@@ -4,6 +4,8 @@ A [Muse](https://muse.ai) skill that teaches your agent to verify a
 bounty, contest, or money-making lead **before** recommending it — or
 declaring it impossible.
 
+![Example gate check: every gate verified against its source, ending in a verdict](assets/example-gate-check.png)
+
 Bounty posts are marketing. This skill makes the agent check, in order:
 
 1. **Delivery route** — what the rules actually require you to submit
