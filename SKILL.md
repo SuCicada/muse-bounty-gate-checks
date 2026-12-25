@@ -1,6 +1,6 @@
 ---
 name: bounty-gate-checks
-description: Verify a bounty, contest, or money-making lead's delivery route, eligibility gates, fees, and payout terms from the authoritative source before recommending it or stating a blocker. Use whenever the user shares a bounty/contest/freebie post and asks whether it is worth doing.
+description: "Check whether a bounty, contest, hackathon, grant or money-making lead is worth doing — verify eligibility, entry fees, delivery route, payout terms and hidden gates from the official rules before starting work. Use when a user shares a bounty or contest post and asks if it is legit, whether they are eligible, or whether it is worth entering."
 ---
 
 # Bounty and contest gate checks
