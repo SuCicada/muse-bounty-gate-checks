@@ -54,6 +54,29 @@ from. The skill is a single `SKILL.md`; there is nothing to build.
 - "Verify the delivery route and entry fee from the rules before we
   start building."
 
+## Worked example — when a repo link won't count
+
+Fictional contest. The promo says “Build a puzzle and share your GitHub
+link.” You plan to submit the repo after the build. Then you read the
+submission rules.
+
+> Upload a source ZIP and one continuous screen recording through the
+> entry form. Start recording before you write the first line of code.
+> Repository links and recordings of a finished demo do not qualify.
+
+You already built the puzzle without recording. You can still zip the
+source, but a walkthrough won't cover the build. A fresh entry would
+need a new puzzle and a recording from the start.
+
+| Gate | Status | Source |
+|---|---|---|
+| Delivery route | ✅ Form accepts a source ZIP and recording | Rules, “Submission” |
+| Build recording | ❌ Missing from the first line of code | Recording requirements above and your build notes |
+| Time to restart | ❌ 20 minutes left for a two-hour build | Entry form countdown and your build notes |
+
+**Skip.** The required build recording is missing and there's no time
+to start over.
+
 ## 中文说明
 
 这是一个 Muse skill：当你把赏金、竞赛或赚钱线索帖子发给 Muse 并问
