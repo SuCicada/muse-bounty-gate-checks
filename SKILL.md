@@ -57,10 +57,41 @@ hours of wasted work later.
   it, convert it with a tool rather than mental timezone math, and state
   it in UTC and the user's local time together. A wrong "expired"
   verdict costs real options.
-- Check the originality / automation rules: some programs disqualify
-  AI-generated or automated entries, require a witnessed build process,
-  or limit entries per account. Enumerate **all** acceptance gates before
-  designing an entry plan, not after building.
+
+### Originality, AI use and automation
+
+Enumerate **all** acceptance gates before designing an entry plan, not
+after building.
+
+- Read the official rules text, FAQ, submission form fields and terms.
+  Check the originality requirements, including third-party work or assets.
+- Check whether AI-generated content, AI assistance or automation is
+  banned, restricted to certain stages, or allowed with disclosure.
+  Verify what must be disclosed, where and when.
+- Check whether a witnessed build or recording is required, when it must
+  start, what it must cover and what evidence must be submitted.
+- Check entry limits per account and how many entries have already used
+  the allowance. Do not evade rules or conceal AI use.
+- In the gate table below, quote the exact wording that decides each
+  gate and name its source and location (section, FAQ question or form
+  field). If you cannot verify a rule or requirement, say what is missing
+  and mark it unchecked rather than assuming permission.
+- A confirmed ban that applies, an exhausted limit or a mandatory
+  requirement the planned entry cannot meet is a decisive fail: skip.
+  A permitted use with a required disclosure is a disclosure step, not a
+  pass until satisfied.
+  If a decisive rule or fact remains unconfirmed, watch; do not build or
+  submit until it is resolved.
+
+Invented examples (not actual contest rules):
+
+- **Decisive fail:** Rules, “Originality”: “AI-generated entries are
+  ineligible.” The planned entry uses generated content → skip.
+- **Disclosure step:** Submission form, “Tools used”: “List any AI
+  assistance.” AI assistance is permitted by the rules → complete that
+  field truthfully before submission.
+- **Unchecked/watch:** FAQ, “Build recording”: “See recording
+  requirements.” The requirements are unavailable → watch until checked.
 
 ## 5. Present each gate with its source
 
